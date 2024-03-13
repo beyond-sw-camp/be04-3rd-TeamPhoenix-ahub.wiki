@@ -91,5 +91,5 @@ SecurityContextPersistenceFilter부터 맨 아랫단의 FilterSecurityIntercepto
 ```
 <br>
 
-* 그 외 필터들
+* **그 외 필터들**
 ![spring security filter chain 설명](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/ab6b6a85-02f7-464c-bf9b-9cbba08a7606)
