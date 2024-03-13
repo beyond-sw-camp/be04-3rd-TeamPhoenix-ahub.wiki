@@ -1,5 +1,5 @@
 # Spring Security
-> Spring Security를 사용한 회원가입, 로그인, 로그아웃 기능을 구현하기 위한 개념
+> Spring Security를 사용한 회원가입, 로그인, 로그아웃 기능을 구현하기 위한 개념 정리
 ```
 Spring security는 스프링 기반 어플리케이션의 보안(인증, 권한, 인가)을 담당하는
 스프링 하위 프레임워크로, 보안과 관련한 옵션을 제공한다.
@@ -22,8 +22,7 @@ SecurityContext.Holder.getContext().getAutentication();
 ### 1.2. 인가(Authorization)
 인증된 사용자가 사이트의 특정 부분으로 접근을 요청할 때, 해당 권한이 있는지 확인하는 절차이다.<br>
 
-
-***
+<br>
 <br>
 
 ## 2. Spring Security 동작 원리
@@ -70,22 +69,23 @@ AuthenticationManager는 인증 객체 처리 권한을 위임받는다. <br>
 SecurityContextHolder에 전달받은 UserDetails 값을 Authentication(인증 객체)에 저장한다. <br>
 인증이 성공한 경우 AuthenticationSuccessHandler를, 실패한 경우 AuthenticationFailureHandler를 실행한다. <br>
 
-***
+<br>
 <br>
 
 ## 3. Security Filter
 ![spring security filter chain](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/73cebc2a-d1cc-4ab3-bfe4-b83ffc3d013a)
 
-> Spring Security는 위와 같이 다양한 필터들로 나누어져 있으며 각 필터에서는 인증, 인가와 관련된 작업을 처리한다. <br>
+> Spring Security는 위와 같이 다양한 필터들로 나누어져 있으며 필터의 흐름에 따라 인증, 인가와 관련된 작업을 처리한다. <br>
 <br>
 
 * **필터의 동작 순서** <br>
 SecurityContextPersistenceFilter부터 맨 아랫단의 FilterSecurityInterceptor까지 순서대로 필터를 거친다. <br>
-필터를 실행할 때에는 화살표로 연결된 오른쪽 박스의 클래스를 거치며 실행한다.<br>
-<br>
-가장 중점적으로 봐야할 필터는 아래와 같다.<br>
-1. UsernamePasswordAuthenticationFilter<br>
+필터를 실행할 때에는 화살표로 연결된 오른쪽 박스의 클래스를 거치며 실행한다.<br> 가장 중점적으로 봐야할 필터는 아래와 같다.<br>
+
+```
+1. UsernamePasswordAuthenticationFilter
 아이디와 패스워드가 넘어오면 인증 요청을 위임하는 인증 관리자 역할을 수행
 
-2. FilterSecurityInterceptor<br>
+2. FilterSecurityInterceptor
 권한 부여 처리를 위임해 접근 제어 결정을 하는 접근 결정 관리자 역할을 수행
+```
