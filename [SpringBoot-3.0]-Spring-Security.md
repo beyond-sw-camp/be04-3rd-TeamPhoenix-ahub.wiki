@@ -124,7 +124,7 @@ SecurityContextHolder에 전달받은 UserDetails 값을 Authentication(인증 �
 > Spring Security는 위와 같이 다양한 필터들로 나누어져 있으며 필터의 흐름에 따라 인증, 인가와 관련된 작업을 처리한다. <br>
 <br>
 
-* **필터의 동작 순서** <br>
+### 3.1. 필터의 동작 순서
 SecurityContextPersistenceFilter부터 맨 아랫단의 FilterSecurityInterceptor까지 순서대로 필터를 거친다. <br>
 필터를 실행할 때에는 화살표로 연결된 오른쪽 박스의 클래스를 거치며 실행한다.<br> 가장 중점적으로 봐야할 필터는 아래와 같다.<br><br>
 
@@ -137,5 +137,5 @@ SecurityContextPersistenceFilter부터 맨 아랫단의 FilterSecurityIntercepto
 ```
 <br>
 
-* **그 외 필터들**
+### 3.2. 각 필터에 대한 설명
 ![spring security filter chain 설명](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/ab6b6a85-02f7-464c-bf9b-9cbba08a7606)
