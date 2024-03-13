@@ -126,7 +126,9 @@ SecurityContextHolder에 전달받은 UserDetails 값을 Authentication(인증 �
 
 ### 3.1. 필터의 동작 순서
 SecurityContextPersistenceFilter부터 맨 아랫단의 FilterSecurityInterceptor까지 순서대로 필터를 거친다. <br>
-필터를 실행할 때에는 화살표로 연결된 오른쪽 박스의 클래스를 거치며 실행한다.<br> 가장 중점적으로 봐야할 필터는 아래와 같다.<br><br>
+
+필터를 실행할 때에는 화살표로 연결된 오른쪽 박스의 클래스를 거치며 실행한다.<br>
+가장 중점적으로 봐야할 필터는 아래와 같다.<br><br>
 
 ```
 1. UsernamePasswordAuthenticationFilter
