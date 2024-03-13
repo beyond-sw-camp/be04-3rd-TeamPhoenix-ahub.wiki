@@ -26,16 +26,36 @@ SecurityContext.Holder.getContext().getAutentication();
 사용자가 form에 id와 password를 입력하면 HTTPServletRequest에 아이디와 비밀번호 정보가 전달된다. <br>
 이때, AuthenticationFilter가 넘어온 아이디와 비밀번호를 받아 유효성 검사를 실행한다. <br>
 <br>
+
 &nbsp;2. 토큰(인증 객체) 생성 <br>
 &nbsp;유효성 검사가 끝나면 UsernamePasswordAuthenticationToken에서 사용자의 아이디와 암호화된 비밀번호를 담은 인증 객체(토큰)를 생성한다. <br>
 <br>
+
 &nbsp;3. AuthenticationFilter로부터 인증 객체 넘겨 받기 <br>
 &nbsp;AuthenticationManager는 인증 객체 처리 권한을 위임받는다. <br>
 &nbsp;여기서 AuthenticationManager는 Provider를 리스트 형체로 가지고 있는 인터페이스로이다. <br>
 <br>
+
 &nbsp;4. 요청을 처리할 Authentication Provider로 객체 전달 <br>
 &nbsp;인증 객체를 확인하여 해당 요청(인증)을 처리할 수 있는 Provider로 인증 객체를 다시 전달한다. <br>
 <br>
 
+5. DB에서 사용자 정보 가져오기 <br>
+사용자 아이디를 UserDetailsService에 전달하여 loadUserByUsername() 메소드로 DB에서 해당 유저의 정보를 가져온다. <br>
+<br>
 
+6. UserDetails 객체에 사용자 정보 담기<br>
+사용자 아이디로 찾은 유저 정보를 UserDetails 객체에 담아 AuthenticationProvider에 전달한다.<br>
+<br>
+
+7. 정보 비교 후 인증 처리<br>
+사용자가 입력한 Authentication(인증 객체)과 UserDetails의 값을 비교하여 일치하는 경우 인증 처리를 진행한다.<br>
+<br>
+
+8 ~ 9. 인증 처리가 완료된 객체 전달<br>
+<br>
+
+10. SecurityContextHolder에 인증 완료된 객체 저장<br>
+SecurityContextHolder에 Authentication(인증 객체)을 저장한다. <br>
+인증이 성공한 경우 AuthenticationSuccessHandler를, 실패한 경우 AuthenticationFailureHandler를 실행한다.
 
