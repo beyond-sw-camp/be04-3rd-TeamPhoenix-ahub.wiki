@@ -21,4 +21,9 @@ SecurityContext.Holder.getContext().getAutentication();
 
 ## 2. Spring Security 동작 원리
 ![spring security 동작원리](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/342cd3dc-2d22-4b4d-843c-85fddbe5e07d)
+```
+1. 사용자가 form에 id와 password를 입력하면 HTTPServletRequest에 아이디와 비밀번호 정보가 전달된다. <br>
+&nbsp; 이때, AuthenticationFilter가 넘어온 아이디와 비밀번호를 받아 유효성 검사를 실행한다. <br>
+2. 유효성 검사가 끝나면 UsernamePasswordAuthenticationToken에서 사용자의 아이디와 암호화된 비밀번호를 담은 인증 객체(토큰)를 생성한다.
+```
 
