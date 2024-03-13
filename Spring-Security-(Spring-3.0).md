@@ -20,8 +20,6 @@ SecurityContext.Holder.getContext().getAutentication();
 ```
 
 ## 2. Spring Security 동작 원리
-![spring security 동작원리](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/342cd3dc-2d22-4b4d-843c-85fddbe5e07d)
-<br>
 
 1. HTTP 요청 수신 <br> 
 사용자가 form에 id와 password를 입력하면 HTTPServletRequest에 아이디와 비밀번호 정보가 전달된다. <br>
@@ -36,5 +34,8 @@ AuthenticationManager는 인증 객체 처리 권한을 위임받는다. <br>
 <br>
 4. 요청을 처리할 Authentication Provider로 객체 전달 <br>
 인증 객체를 확인하여 해당 요청(인증)을 처리할 수 있는 Provider로 인증 객체를 다시 전달한다. <br>
+
+![spring security 동작원리](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/342cd3dc-2d22-4b4d-843c-85fddbe5e07d)
+<br>
 
 
