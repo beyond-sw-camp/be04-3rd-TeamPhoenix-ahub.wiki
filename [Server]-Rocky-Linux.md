@@ -6,19 +6,21 @@ LTS 버전인 CentOS 7에서 마이그레이션 한다고 가정하고 가장 �
 ***
 
 ## 1. Install 
-### 1-1. download
+### 1-1. Download
 
-아래 링크에서 Rocky Linux 8.x 버전을 받아준다. (CLI 환경에 익숙해지기 위해 Minimal로 받는다.) 
-[Rocky Linux download ](https://rockylinux.org/ko/download)
-
+아래 링크에서 Rocky Linux 8.x 버전 이미지를 받을 수 있다. <br>
+[Rocky Linux download ](https://rockylinux.org/ko/download) <br>
+<img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/f01bf229-0a13-4de7-a364-2cdd43fa2acc" alt="image" width=50% height=50%>
 
 ### 1-2. Virtual BOX
-1. ISO 이미지를 선택한다. 
-![image](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/3c8cb734-506d-40e0-8bb6-1b8a44c11125)
- 다운로드 받은 ISO 이미지를 선택해준다. 
-RHEL의 포크인 만큼 Red Hat 리눅스가 선택 되는 것을 확인할 수 있다. 
+1. ISO 이미지를 선택한다.  <br><br>
+<img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/7e3ff5ae-0be2-4b2e-9b58-c0afb82f06ff" alt="image" width=50% height=50%>  <br>
 
+다운로드 받은 ISO 이미지를 선택해준다. <br>
+RHEL의 포크인 만큼 Red Hat 리눅스가 선택 되는 것을 확인할 수 있다. <br>
+무인 설치 건너뛰기를 체크, 이후 메모리나 디스크 크기는 필요한 만큼 지정해준다.
 
+2. 
 
 ***
 
