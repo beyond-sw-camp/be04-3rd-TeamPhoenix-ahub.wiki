@@ -1,3 +1,5 @@
+> Spring Security를 사용한 회원가입, 로그인, 로그아웃 기능을 구현하기 위한 개념
+
 # Spring Security
 
 ```
