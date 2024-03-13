@@ -53,9 +53,9 @@ SecurityContext.Holder.getContext().getAutentication();
 <br>
 
 8. 인증 처리가 완료된 객체 전달<br>
+<br>
 
 9. 인증 처리가 완료된 객체 전달<br>
-8 ~ 9. 
 <br>
 
 10. SecurityContextHolder에 인증 완료된 객체 저장<br>
