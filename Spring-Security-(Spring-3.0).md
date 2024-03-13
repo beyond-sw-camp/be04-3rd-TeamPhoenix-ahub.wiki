@@ -27,7 +27,7 @@ SecurityContext.Holder.getContext().getAutentication();
 이때, AuthenticationFilter가 넘어온 아이디와 비밀번호를 받아 유효성 검사를 실행한다. <br>
 <br>
 
-&nbsp;2. 토큰(인증 객체) 생성 <br>
+2. 토큰(인증 객체) 생성 <br>
 &nbsp;유효성 검사가 끝나면 UsernamePasswordAuthenticationToken에서 사용자의 아이디와 암호화된 비밀번호를 담은 인증 객체(토큰)를 생성한다. <br>
 <br>
 
