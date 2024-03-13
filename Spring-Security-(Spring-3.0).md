@@ -52,7 +52,10 @@ SecurityContext.Holder.getContext().getAutentication();
 사용자가 입력한 Authentication(인증 객체)과 UserDetails의 값을 비교하여 일치하는 경우 인증 처리를 진행한다.<br>
 <br>
 
-8 ~ 9. 인증 처리가 완료된 객체 전달<br>
+8. 인증 처리가 완료된 객체 전달<br>
+
+9. 인증 처리가 완료된 객체 전달<br>
+8 ~ 9. 
 <br>
 
 10. SecurityContextHolder에 인증 완료된 객체 저장<br>
