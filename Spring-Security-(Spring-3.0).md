@@ -22,6 +22,10 @@ SecurityContext.Holder.getContext().getAutentication();
 ### 1.2. 인가(Authorization)
 인증된 사용자가 사이트의 특정 부분으로 접근을 요청할 때, 해당 권한이 있는지 확인하는 절차이다.<br>
 
+
+***
+
+
 ## 2. Spring Security 동작 원리
 ![spring security 동작원리](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/342cd3dc-2d22-4b4d-843c-85fddbe5e07d)
 <br>
