@@ -36,7 +36,7 @@ SecurityContext.Holder.getContext().getAutentication();
 &nbsp;여기서 AuthenticationManager는 Provider를 리스트 형체로 가지고 있는 인터페이스로이다. <br>
 <br>
 
-&nbsp;4. 요청을 처리할 Authentication Provider로 객체 전달 <br>
+4. 요청을 처리할 Authentication Provider로 객체 전달 <br>
 &nbsp;인증 객체를 확인하여 해당 요청(인증)을 처리할 수 있는 Provider로 인증 객체를 다시 전달한다. <br>
 <br>
 
