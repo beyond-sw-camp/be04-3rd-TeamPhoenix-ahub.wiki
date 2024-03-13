@@ -90,5 +90,5 @@ SecurityContextPersistenceFilter부터 맨 아랫단의 FilterSecurityIntercepto
 권한 부여 처리를 위임해 접근 제어 결정을 하는 접근 결정 관리자 역할을 수행
 ```
    <br>
-* 그 외 필터들   
+* 그 외 필터들
 ![spring security filter chain 설명](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/3e5a300d-e12f-4a09-a999-fa67f6f0f526)
