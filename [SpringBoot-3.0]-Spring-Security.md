@@ -80,7 +80,7 @@ SecurityContextHolder에 전달받은 UserDetails 값을 Authentication(인증 �
 
 * **필터의 동작 순서** <br>
 SecurityContextPersistenceFilter부터 맨 아랫단의 FilterSecurityInterceptor까지 순서대로 필터를 거친다. <br>
-필터를 실행할 때에는 화살표로 연결된 오른쪽 박스의 클래스를 거치며 실행한다.<br> 가장 중점적으로 봐야할 필터는 아래와 같다.<br>
+필터를 실행할 때에는 화살표로 연결된 오른쪽 박스의 클래스를 거치며 실행한다.<br> 가장 중점적으로 봐야할 필터는 아래와 같다.<br><br>
 
 ```
 1. UsernamePasswordAuthenticationFilter
@@ -89,6 +89,6 @@ SecurityContextPersistenceFilter부터 맨 아랫단의 FilterSecurityIntercepto
 2. FilterSecurityInterceptor
 권한 부여 처리를 위임해 접근 제어 결정을 하는 접근 결정 관리자 역할을 수행
 ```
-   
+   <br>
 * 그 외 필터들   
 ![spring security filter chain 설명](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/3e5a300d-e12f-4a09-a999-fa67f6f0f526)
