@@ -21,6 +21,52 @@ SecurityContext.Holder.getContext().getAutentication();
 
 ### 1.2. 인가(Authorization)
 인증된 사용자가 사이트의 특정 부분으로 접근을 요청할 때, 해당 권한이 있는지 확인하는 절차이다.<br>
+<br>
+
+### 1.3. UserDetailsService
+Spring Security에서 제공하는 DB에서 유저의 정보를 가져오는 인터페이스로, **UserDetails를 리턴타입** 으로 갖는다. <br>
+구현해야하는 기본 오버라이딩 메소드는 다음과 같다.<br>
+```
+* loadUserByUser()
+DB에서 유저의 정보를 불러와서 UserDetails로 리턴
+리턴타입: UserDetails
+```
+
+### 1.4. UserDetails
+Spring Security에서 사용자의 정보를 담는 인터페이스이다. <br>
+사용자 정보를 불러오기 위해 제공되는 기본 오버라이드 메소드는 다음과 같다. <br>
+
+```
+* getAuthorities()
+계정의 권한 목록을 리턴하는 메소드
+리턴타입: Collection<? extends GrantedAuthority>
+
+* getPassword()
+계정의 비밀번호를 리턴하는 메소드
+리턴타입: String
+
+* getUsername()
+계정의 고유한 값을 리턴(ex. DB의 PK값, 중복이 없는 이메일 값 등)
+리턴타입: String
+
+* getAccountNonExpired()
+계정의 만료 여부 리턴
+리턴타입: boolean(기본값=true, 만료안됨)
+
+* isAccountNonLocked()
+계정의 잠김 여부 리턴
+리턴타입: boolean(기본값=true, 잠기지 않음)
+
+* isCredentialsNonExpired()
+비밀번호 만료 여부 리턴
+리턴타입: boolean(기본값=ture, 만료 안됨)
+
+* isEnabled()
+계정의 활성화 여부 리턴
+리턴타입: boolean(기본값=true, 활성화 됨)
+```
+
+
 
 <br>
 <br>
