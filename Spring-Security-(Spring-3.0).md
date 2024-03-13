@@ -13,6 +13,7 @@ Spring security는 스프링 기반 어플리케이션의 보안(인증, 권한,
 &nbsp;&nbsp;인증 시 id와 password를 담고 인증 검증을 위해 전달되어 사용된다.<br><br>
 &nbsp; **2. 인증 후 세션에 담기 위한 용도** <br>
 &nbsp;&nbsp; 인증 후 최종 인증 결과(user객체, 권한정보 리스트)를 담고 Security Context에 저장되어 아래와 같은 코드로 전역적 참조가 가능하다.<br>
+<br>
 
 ### 1.2. 인가(Authorization)
 인증된 사용자가 사이트의 특정 부분으로 접근을 요청할 때, 해당 권한이 있는지 확인하는 절차이다.
