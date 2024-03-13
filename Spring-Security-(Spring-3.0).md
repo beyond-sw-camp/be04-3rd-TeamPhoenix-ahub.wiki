@@ -69,3 +69,5 @@ AuthenticationManager는 인증 객체 처리 권한을 위임받는다. <br>
 SecurityContextHolder에 Authentication(인증 객체)을 저장한다. <br>
 인증이 성공한 경우 AuthenticationSuccessHandler를, 실패한 경우 AuthenticationFailureHandler를 실행한다.
 
+## 3. Security Filter Chain
+
