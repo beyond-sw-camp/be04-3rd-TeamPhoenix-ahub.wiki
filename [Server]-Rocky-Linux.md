@@ -13,14 +13,26 @@ LTS 버전인 CentOS 7에서 마이그레이션 한다고 가정하고 가장 �
 <img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/f01bf229-0a13-4de7-a364-2cdd43fa2acc" alt="image" width=50% height=50%>
 
 ### 1-2. Virtual BOX
-1. ISO 이미지를 선택한다.  <br><br>
-<img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/7e3ff5ae-0be2-4b2e-9b58-c0afb82f06ff" alt="image" width=50% height=50%>  <br>
-
+**1. ISO 이미지를 선택한다.**  <br>
 다운로드 받은 ISO 이미지를 선택해준다. <br>
 RHEL의 포크인 만큼 Red Hat 리눅스가 선택 되는 것을 확인할 수 있다. <br>
-무인 설치 건너뛰기를 체크, 이후 메모리나 디스크 크기는 필요한 만큼 지정해준다.
+무인 설치 건너뛰기를 체크, 이후 메모리나 디스크 크기는 필요한 만큼 지정해준다.<br>
+<img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/7e3ff5ae-0be2-4b2e-9b58-c0afb82f06ff" alt="image" width=50% height=50%>  <br>
 
-2. 
+
+
+**2. 언어, OS 설정을 진행한다.**<br>
+기본적으로 root 유저 비밀번호 지정, 디스크 파티셔닝 작업을 해준다. <br>
+필요한 경우 새로운 유저를 생성하거나 네트워크 설정 추가, 설치 소프트웨어 지정 등을 할 수도 있다. <br>
+<img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/a2d627b6-13ae-4320-9a93-c288aefc97af" alt="image" width=50% height=50%>  <br>
+<img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/dc2f4a52-6846-4c21-a1de-b60f2d8e84e7" alt="image" width=50% height=50%>  <br>
+<img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/512d969e-46f1-46cc-9436-758447e2582d" alt="image" width=50% height=50%>  <br>
+<img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/4f6948d1-8ac7-4885-a373-d9a82b0ee183" alt="image" width=50% height=50%>  <br>
+
+**3. 설치가 완료되면 restart**<br>
+설정한 root id/pwd를 사용해 로그인 할 수 있다. <br>
+<img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/e2d219ba-cce1-4d52-a086-36aff7afae30" alt="image" width=50% height=50%>  <br>
+<img src="https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/635d4626-88b7-4a8e-ba4d-ae038e151046" alt="image" width=50% height=50%>  <br><br>
 
 ***
 
@@ -33,6 +45,6 @@ RHEL의 포크인 만큼 Red Hat 리눅스가 선택 되는 것을 확인할 수
 
 ### 2-3. ssh  
 
-### 2-4. 
+### 2-4. ftp
 
 ### 2-4. firewalld 
