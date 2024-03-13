@@ -28,16 +28,16 @@ SecurityContext.Holder.getContext().getAutentication();
 <br>
 
 2. 토큰(인증 객체) 생성 <br>
-&nbsp;유효성 검사가 끝나면 UsernamePasswordAuthenticationToken에서 사용자의 아이디와 암호화된 비밀번호를 담은 인증 객체(토큰)를 생성한다. <br>
+유효성 검사가 끝나면 UsernamePasswordAuthenticationToken에서 사용자의 아이디와 암호화된 비밀번호를 담은 인증 객체(토큰)를 생성한다. <br>
 <br>
 
 3. AuthenticationFilter로부터 인증 객체 넘겨 받기 <br>
-&nbsp;AuthenticationManager는 인증 객체 처리 권한을 위임받는다. <br>
-&nbsp;여기서 AuthenticationManager는 Provider를 리스트 형체로 가지고 있는 인터페이스로이다. <br>
+AuthenticationManager는 인증 객체 처리 권한을 위임받는다. <br>
+여기서 AuthenticationManager는 Provider를 리스트 형체로 가지고 있는 인터페이스로이다. <br>
 <br>
 
 4. 요청을 처리할 Authentication Provider로 객체 전달 <br>
-&nbsp;인증 객체를 확인하여 해당 요청(인증)을 처리할 수 있는 Provider로 인증 객체를 다시 전달한다. <br>
+인증 객체를 확인하여 해당 요청(인증)을 처리할 수 있는 Provider로 인증 객체를 다시 전달한다. <br>
 <br>
 
 5. DB에서 사용자 정보 가져오기 <br>
