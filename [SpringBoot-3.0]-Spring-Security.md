@@ -40,7 +40,7 @@ SecurityContext.Holder.getContext().getAutentication();
 
 3. **AuthenticationFilter로부터 인증 객체 넘겨 받기** <br>
 AuthenticationManager는 인증 객체 처리 권한을 위임받는다. <br>
-여기서 AuthenticationManager는 Provider를 리스트 형체로 가지고 있는 인터페이스로이다. <br>
+여기서 AuthenticationManager는 Provider를 리스트 형체로 가지고 있는 인터페이스이다. <br>
 <br>
 
 4. **요청을 처리할 Authentication Provider로 객체 전달** <br>
@@ -60,13 +60,14 @@ AuthenticationManager는 인증 객체 처리 권한을 위임받는다. <br>
 <br>
 
 8. **인증 처리가 완료된 객체 전달**<br>
+인증 처리가 성공적으로 완료되면 사용자가 입력했던 Authentication 인증 객체는 폐기되고, DB에서 가져온 UserDetails의 값을 전달한다.
 <br>
 
 9. **인증 처리가 완료된 객체 전달**<br>
 <br>
 
 10. **SecurityContextHolder에 인증 완료된 객체 저장** <br>
-SecurityContextHolder에 Authentication(인증 객체)을 저장한다. <br>
+SecurityContextHolder에 전달받은 UserDetails 값을 Authentication(인증 객체)에 저장한다. <br>
 인증이 성공한 경우 AuthenticationSuccessHandler를, 실패한 경우 AuthenticationFailureHandler를 실행한다. <br>
 
 ***
