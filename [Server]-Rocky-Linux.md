@@ -40,11 +40,42 @@ RHEL의 포크인 만큼 Red Hat 리눅스가 선택 되는 것을 확인할 수
 ***
 
 ## 2. How to Use 
-### 2-1. static IP
+### 2-1. static IP <br>
+별도의 네트워크 설정을 하지 않았기 때문에 네트워크 연결이 안되어 있을 것이다. <br>
+Static IP를 설정하고 외부와 통신할 수 있게 해보자.
+ 
+**1. ip addr로 ip 확인** <br>
+![image](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/b069d5ee-ec61-4b6b-abef-68638df0206e) 
+<br> 아무 IP도 할당되지 않은 것을 확인할 수 있다. 
+<br>
+
+**2. cd /etc/sysconfig/network-script/** <br>
+/etc/sysconfig 는 시스템과 네트워크 설정 파일을 관리하는 디렉토리다. <br>
+sysconfig 아래의 network-script 디렉토리에는 랜 카드별 네트워크 설정 파일과 bonding에 필요한 파일들이 저장될 수 있다. <br>    
+![image](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/49e69f4c-bf45-41e0-8f21-0443a50f1cfa)
+<br> 
+
+**3. vi 편집기를 사용해 네트워크 파일을 수정한다.** <br>
+BOOTPROTO = none <br>
+IPV6INIT 주석 처리 <br> 
+ONBOOT=yes <br>
+IPADDR=할당된 IP <br>
+PREFIX=할당된 IP의 서브넷 마스크 <br>
+GATEWAY=게이트웨이 IP 주소 <br>
+![image](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/234d3b57-ad98-413b-acb5-277c00bba59a) <br>
+![image](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/32fedd8c-a846-4d23-b542-419d61fab416) <br>
+
+**4. systemctl restart NetworkManager** <br>
+네트워크 매니저를 재시작해서 변경된 네트워크 설정을 적용한다. (reboot해도 됨) <br>
+![image](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/45455818-9e1a-4607-adf2-4009de442430) <br>
+
+**5. ip addr로 설정한 ip가 잘 설정되었는지 확인 후 ping 테스트 해보기** <br> 
+ip도 제대로 들어가 있고 ping도 잘 된다. 이제  패키지 인스톨 명령어를 사용해 다른 패키지들을 받을 수 있다. <br>
+![image](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/69e016bd-2146-4d66-9f4b-5514765161fc)
 
 
 ### 2-2. bonding  
-대역폭을 늘려야 할 경우 bonding을 사용해 대역폭을 늘릴 수 있다. 
+대역폭을 늘려야 할 경우 bonding을 사용해 대역폭을 늘릴 수 있다. 다음에 VM 머신 랜카드 추가해서 설치할 때 정리해봄...
 
 ### 2-3. ssh  
 
