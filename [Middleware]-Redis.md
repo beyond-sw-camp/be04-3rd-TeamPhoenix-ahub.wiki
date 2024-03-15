@@ -15,6 +15,7 @@ Redis는 메모리 서버의 역할을 하는 **키-값 형태의 데이터 스�
 레디스에 해당 데이터가 없다면, 서비스단에서 DB로 다시 요청을 전송하여 데이터를 요청하게 된다. <br>
 
 ![redis](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/4fc560ba-c574-4573-ab08-83eab04570f9)
+<br>
 
 ## 2. 레디스를 사용하는 이유
 
