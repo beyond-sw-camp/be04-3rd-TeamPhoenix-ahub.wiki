@@ -19,3 +19,8 @@ Redis는 메모리 서버의 역할을 하는 **키-값 형태의 데이터 스�
 ## 캐싱 
 
 ## Refresh Token 저장
+
+
+***
+### 참고문서
+[레디스(Redis)는 언제 어떻게 사용하는 게 좋을까](https://brunch.co.kr/@skykamja24/575)
