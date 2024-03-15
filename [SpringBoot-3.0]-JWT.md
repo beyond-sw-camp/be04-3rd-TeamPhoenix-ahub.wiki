@@ -48,7 +48,7 @@ HTTP는 기본적으로 무상태성(state-less)를 지향한다.
 
 ### 2. JWT 프로세스
 
-![jwt](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/444e52a2-2312-4276-ba70-4ee6b4330c08)
+![jwt](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/87284220/9fee1637-8954-42dc-879f-a76cbf8eb2ea)
 
 <br>
 
@@ -71,6 +71,12 @@ JWT를 헤더에 담아 클라이언트에게 전송 <br>
 
 3. 서버는 헤더를 확인하여 사용자 인증을 확인, 인증이 되면 API에 대한 응답을 보냄 <br>
 
+### 3. 장단점
+
+#### 3.1. 장점
+* 무상태성으로 인해 토큰이 로컬에 저장되므로, 서버 용량에 영향을 끼치지 않는다. <br>
+* 비대칭키를 통해 암호화되므로 보다 안전하다. <br>
+* 
 
 
 ***
@@ -80,3 +86,4 @@ JWT를 헤더에 담아 클라이언트에게 전송 <br>
 + 사이트 <br>
 [JWT 사용 이유](https://puleugo.tistory.com/138) 
 [세션과 토큰의 차이](https://velog.io/@ddangle/Session%EC%84%B8%EC%85%98%EA%B3%BC-Token%ED%86%A0%ED%81%B0%EC%9D%98-%EC%B0%A8%EC%9D%B4%EB%8A%94)
+[알고쓰자 JWT](https://velog.io/@chuu1019/%EC%95%8C%EA%B3%A0-%EC%93%B0%EC%9E%90-JWTJson-Web-Token)
