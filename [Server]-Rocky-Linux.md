@@ -88,7 +88,7 @@ ip도 제대로 들어가 있고 ping도 잘 된다. 이제  패키지 인스톨
 사용중 or 설치시에 발생했던 error 정리
 ```
 
-### Error: Failed to downloa metadata for repo 'appstream' : Cannot prepare internal mirrorlist~
+### Failed to downloa metadata for repo 'appstream' : Cannot prepare internal mirrorlist~
 ![image](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/a497c9dc-d070-4a40-887c-178feaca698a) <br>
 패키지 설치 시 미러 사이트에 접속하지 못하거나 DNS설정이 안되어 있어서 발생하는 에러. <br>
 minimal 버전으로 설치해보니 resolv.conf 파일이 없어서 dns 설정이 안되어있었음. <br>
