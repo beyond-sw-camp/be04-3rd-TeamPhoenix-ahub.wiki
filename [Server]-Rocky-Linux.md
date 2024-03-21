@@ -82,3 +82,21 @@ ip도 제대로 들어가 있고 ping도 잘 된다. 이제  패키지 인스톨
 ### 2-4. ftp
 
 ### 2-4. firewalld 
+
+## Errors 
+```
+사용중 or 설치시에 발생했던 error 정리
+```
+
+### Error: Failed to downloa metadata for repo 'appstream' : Cannot prepare internal mirrorlist~
+![image](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/a497c9dc-d070-4a40-887c-178feaca698a) <br>
+패키지 설치 시 미러 사이트에 접속하지 못하거나 DNS설정이 안되어 있어서 발생하는 에러. <br>
+minimal 버전으로 설치해보니 resolv.conf 파일이 없어서 dns 설정이 안되어있었음. <br>
+`ping google.com` 으로 ping 테스트 후 실패한다면 resolv.conf 설정을 손 봐주면 된다. <br>
+여기서는 /etc/resolv.conf 파일 자체가 없으므로 파일을 생성하고 네임서버를 추가해준다. <br>
+`echo 'nameserver 8.8.8.8' > /etc/resolv.conf` <br>
+![image](https://github.com/beyond-sw-camp/be04-3rd-TeamPhoenix-ahub/assets/108782390/3a930516-c54b-4bb0-a606-f7dbe3712750) <br>
+커맨드 실행 후 ping 테스트 해보면 정상적으로 핑이 가는 것을 확인할 수 있다. 핑 확인 후 패키지를 다시 설치해 준다.  
+
+ 
+
